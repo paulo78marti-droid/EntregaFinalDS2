@@ -1,0 +1,14 @@
+[
+  {"codigo": "SAL", "ciudad": "Salta",                 "region": "NOA",                   "latitud": -24.79, "longitud": -65.41},
+  {"codigo": "TUC", "ciudad": "San Miguel de Tucumán", "region": "NOA",                   "latitud": -26.82, "longitud": -65.22},
+  {"codigo": "POS", "ciudad": "Posadas",               "region": "NEA",                   "latitud": -27.37, "longitud": -55.90},
+  {"codigo": "RES", "ciudad": "Resistencia",           "region": "NEA",                   "latitud": -27.46, "longitud": -58.98},
+  {"codigo": "MDZ", "ciudad": "Mendoza",               "region": "Cuyo",                  "latitud": -32.89, "longitud": -68.83},
+  {"codigo": "SJU", "ciudad": "San Juan",              "region": "Cuyo",                  "latitud": -31.54, "longitud": -68.54},
+  {"codigo": "ENS", "ciudad": "Ensenada",              "region": "Pampeana",              "latitud": -34.86, "longitud": -57.91},
+  {"codigo": "COR", "ciudad": "Córdoba",               "region": "Pampeana",              "latitud": -31.42, "longitud": -64.18},
+  {"codigo": "BRC", "ciudad": "San Carlos de Bariloche","region": "Patagonia andina",     "latitud": -41.13, "longitud": -71.31},
+  {"codigo": "EQS", "ciudad": "Esquel",                "region": "Patagonia andina",      "latitud": -42.91, "longitud": -71.32},
+  {"codigo": "REL", "ciudad": "Trelew",                "region": "Patagonia extraandina", "latitud": -43.25, "longitud": -65.31},
+  {"codigo": "RGL", "ciudad": "Río Gallegos",          "region": "Patagonia extraandina", "latitud": -51.62, "longitud": -69.22}
+]

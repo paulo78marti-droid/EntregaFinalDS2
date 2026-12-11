@@ -1,0 +1,82 @@
+{
+  "modelo": "RandomForestClassifier",
+  "mejores_hiperparametros": {
+    "max_depth": 8,
+    "min_samples_leaf": 10,
+    "n_estimators": 400
+  },
+  "f1_macro_validacion_cruzada": 0.498,
+  "train": {
+    "accuracy": 0.649,
+    "f1_macro": 0.64
+  },
+  "test": {
+    "accuracy": 0.542,
+    "f1_macro": 0.514,
+    "por_clase": {
+      "baja": {
+        "precision": 0.695,
+        "recall": 0.635,
+        "f1-score": 0.664,
+        "support": 222.0
+      },
+      "media": {
+        "precision": 0.424,
+        "recall": 0.271,
+        "f1-score": 0.331,
+        "support": 155.0
+      },
+      "alta": {
+        "precision": 0.446,
+        "recall": 0.709,
+        "f1-score": 0.547,
+        "support": 127.0
+      }
+    }
+  },
+  "linea_de_base_climatologica_test": {
+    "accuracy": 0.5,
+    "f1_macro": 0.479
+  },
+  "brecha_f1_train_test": 0.126,
+  "importancia_variables": {
+    "temp_media_mes_anterior": 0.23,
+    "lluvia_mismo_mes_anio_anterior": 0.154,
+    "lluvia_mes_anterior": 0.143,
+    "mes_cos": 0.136,
+    "lluvia_prom_3_meses": 0.113,
+    "mes_sin": 0.073,
+    "region_Patagonia andina": 0.05,
+    "region_NOA": 0.05,
+    "region_NEA": 0.015,
+    "region_Pampeana": 0.014,
+    "region_Patagonia extraandina": 0.013,
+    "region_Cuyo": 0.008
+  },
+  "cortes_terciles_mm": {
+    "Cuyo": {
+      "corte_baja_media": 13.2,
+      "corte_media_alta": 30.1
+    },
+    "NEA": {
+      "corte_baja_media": 95.3,
+      "corte_media_alta": 153.1
+    },
+    "NOA": {
+      "corte_baja_media": 100.3,
+      "corte_media_alta": 231.6
+    },
+    "Pampeana": {
+      "corte_baja_media": 53.2,
+      "corte_media_alta": 92.3
+    },
+    "Patagonia andina": {
+      "corte_baja_media": 42.7,
+      "corte_media_alta": 91.8
+    },
+    "Patagonia extraandina": {
+      "corte_baja_media": 16.2,
+      "corte_media_alta": 26.0
+    }
+  }
+}
