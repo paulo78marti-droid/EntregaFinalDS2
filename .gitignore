@@ -1,0 +1,23 @@
+# Credenciales y configuración local
+.env
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos generados por el pipeline (se recrean corriendo main.py)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+reports/*.joblib
+
+# Logs de ejecución
+logs/
+
+# Atajo local para Windows (no forma parte del repositorio)
+ejecutar_todo.bat
