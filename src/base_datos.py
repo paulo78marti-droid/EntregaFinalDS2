@@ -26,6 +26,7 @@ Por qué así:
 """
 import logging
 from datetime import date
+from pathlib import Path
 
 import pandas as pd
 import polars as pl
@@ -97,6 +98,8 @@ class Prediccion(Base):
 def crear_motor(database_url: str) -> Engine:
     """Crea la conexión y las tablas que falten (no borra las existentes)."""
     motor = create_engine(database_url)
+    if motor.url.get_backend_name() == "sqlite" and motor.url.database and motor.url.database != ":memory:":
+        Path(motor.url.database).parent.mkdir(parents=True, exist_ok=True)
     Base.metadata.create_all(motor)
     return motor
 
